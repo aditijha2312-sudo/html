@@ -1,0 +1,38 @@
+*{
+    height:500vh;
+}
+.boxes{
+    width: 400px;
+    height: 400px;
+    margin: 200px auto;
+    background-color: wheat;
+}
+.box{
+    width: 100px;
+    height: 100px;
+
+}
+.red{
+    background-color: red;
+    position: relative;
+    left: 200px;
+    top: 200px;
+}
+.green{
+    background-color: green;
+    position: absolute;
+    left: 150px;
+
+    
+}
+.blue{
+    background-color: blue;
+    position: fixed;
+    right: 200px;
+    bottom: 200px;
+}
+.purple{
+    background-color: purple;
+    position: sticky;
+    top: 200px;
+}
